@@ -6,7 +6,7 @@
 
 ### OpenSCAD, without losing the code.
 
-**A source-first CAD workbench for makers who want a capable editor, real geometry, and local project control—while keeping ordinary OpenSCAD source as the durable artifact.**
+**A source-first CAD workbench for makers who want a capable editor, real geometry, and local project control—while keeping ordinary OpenSCAD source as the durable artifact.** [A Fork Commons project](https://forkcommons.org/makers.html#shipping-now).
 
 [Product site](https://scadmill-beta.sconverse.chatgpt.site) · [Download Windows beta](https://github.com/scottconverse/scadmill/releases/download/v0.1.0-beta.3/ScadMill_0.1.0-beta.3_x64-setup.exe) · [User manual](https://scadmill-beta.sconverse.chatgpt.site/manual) · [Architecture](https://scadmill-beta.sconverse.chatgpt.site/architecture)
 

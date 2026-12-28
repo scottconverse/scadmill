@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-27-fork-commons-link",
+  "createdAt": "2026-12-27T23:30:00-07:00",
+  "summary": "Add a link to the project's Fork Commons page in the README and website footer, a canonical tag and a sitemap. Text only; no application code.",
+  "author": { "kind": "agent", "name": "Claude Code", "model": "Claude Sonnet 5.6", "role": "implementer" },
+  "specSections": ["Section 2.4 provenance ledger"],
+  "filesTouched": [
+    { "path": "README.md", "status": "modified" },
+    { "path": "docs/index.html", "status": "modified" },
+    { "path": "docs/sitemap.xml", "status": "added" },
+    { "path": "provenance/entries/2026-12-27-fork-commons-link.json", "status": "added" }
+  ],
+  "externalInputs": [
+    { "url": "https://forkcommons.org/makers.html", "accessedOn": "2026-12-27", "purpose": "The Fork Commons page the new link points to." }
+  ],
+  "providedInputs": [],
+  "decisions": [],
+  "testEvidence": [],
+  "nearMisses": [],
+  "questions": [],
+  "attestation": "No prohibited source was consulted in producing this change."
+}
